@@ -1,0 +1,38 @@
+{
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "React Router",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Firebase (Auth/Hosting)",
+    "Git & GitHub",
+    "Tailwind CSS",
+    "JSP",
+    "Java",
+    "Oracle SQL"
+  ],
+  "projects": [
+  {
+    "title": "Course Management System",
+    "description": "A MERN stack web app for managing courses. Features include adding, updating, deleting, and viewing course details with secure user authentication.",
+    "link": "https://coursebdbymhb.netlify.app/"
+  },
+  {
+    "title": "EchoTalk",
+    "description": "A modern web platform for creating, sharing, and engaging with topic-based posts using tags. Includes search, commenting, upvoting/downvoting, and reporting.",
+    "link": "https://echotalkbymahbub.netlify.app/"
+  },
+  {
+    "title": "Recipe Book ",
+    "description": "Full-stack recipe app with top recipes, detailed pages, authentication, protected routes, and responsive design. Built with React, Node.js, MongoDB & Firebase.",
+    "link": "https://recipe-book-project-767d5.web.app/"
+  }
+
+]
+
+}
+

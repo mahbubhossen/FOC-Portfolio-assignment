@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mahbub Hossen — Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!--  Header & Navbar -->
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <div class="brand">
+          <span class="brand__logo" aria-hidden="true">MH</span>
+          <div class="brand__text">
+            <strong>Mahbub Hossen</strong>
+            <small>Junior MERN Stack Developer</small>
+          </div>
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="nav" aria-label="Main">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="#about">About</a></li>
+            <li><a class="nav__link" href="#skills">Skills</a></li>
+            <li><a class="nav__link" href="#projects">Projects</a></li>
+            <li><a class="nav__link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button
+          class="hamburger"
+          id="menuBtn"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          aria-label="Open menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+        <ul>
+          <li><a class="mobile-link" href="#about">About</a></li>
+          <li><a class="mobile-link" href="#skills">Skills</a></li>
+          <li><a class="mobile-link" href="#projects">Projects</a></li>
+          <li><a class="mobile-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero  -->
+    <section class="hero section" id="home" aria-label="Introduction">
+      <div class="container hero__grid">
+        <!-- Left: Content -->
+        <div class="hero__content reveal">
+          <h1>Hi, I’m <span class="accent">Mahbub</span> 👋</h1>
+          <p class="lead">
+            Results-driven and detail-oriented Junior MERN Stack Developer based
+            in Bangladesh. I design and build responsive, scalable, and
+            user-friendly web apps—front to back.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn btn--ghost">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Right: Picture -->
+        <div class="hero__image reveal">
+          <img src="assets/my-photo.jpg" alt="Mahbub Profile Picture" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-label="About Me">
+      <div class="container">
+        <h2 class="section__title">About Me</h2>
+        <p class="section__text reveal">
+          I’m a Junior MERN Stack Developer passionate about building clean UIs
+          and scalable backends. I enjoy learning, iterating, and delivering
+          impactful solutions. My experience spans real-world projects such as a
+          Course Management System, a social platform (EchoTalk), and a
+          full-featured Recipe Book app, alongside academic projects like Hostel
+          Management System (JSP + Java + Oracle).
+        </p>
+        <ul class="about__highlights reveal">
+          <li>Strong foundations in HTML • CSS • JavaScript</li>
+          <li>Proficient with React, Node.js, Express, MongoDB</li>
+          <li>Experienced with Firebase Authentication & Hosting</li>
+          <li>Hands-on with GitHub collaboration & modern workflows</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills  -->
+    <section class="section" id="skills" aria-label="Skills">
+      <div class="container">
+        <h2 class="section__title">Skills</h2>
+        <div id="skillsGrid" class="skills__grid reveal" aria-live="polite">
+          <!-- Loaded dynamically from data.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects  -->
+    <section class="section" id="projects" aria-label="Projects">
+      <div class="container">
+        <h2 class="section__title">Projects</h2>
+        <div id="projectsGrid" class="projects__grid reveal" aria-live="polite">
+          <!-- Loaded dynamically from data.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" aria-label="Contact">
+      <div class="container contact__wrap">
+        <h2 class="section__title">Contact</h2>
+        <p class="section__text reveal">
+          Want to collaborate or hire me for your next project? Let’s connect.
+        </p>
+
+        <div class="contact__cards">
+          <!-- Email -->
+          <a
+            class="contact__card reveal"
+            href="mailto:your.email@example.com"
+            aria-label="Email"
+          >
+            <span class="contact__emoji" aria-hidden="true">📧</span>
+            <div>
+              <strong>Email</strong>
+              <div>mahbubhossenpg@gmail.com</div>
+            </div>
+          </a>
+
+          <!-- LinkedIn -->
+          <a
+            class="contact__card reveal"
+            href="https://www.linkedin.com/in/mahbub--hossen/"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="LinkedIn"
+          >
+            <span class="contact__emoji" aria-hidden="true">💼</span>
+            <div>
+              <strong>LinkedIn</strong>
+              <div>https://www.linkedin.com/in/mahbub--hossen/</div>
+            </div>
+          </a>
+
+          <!-- GitHub -->
+          <a
+            class="contact__card reveal"
+            href="https://github.com/mahbubhossen"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub"
+          >
+            <span class="contact__emoji" aria-hidden="true">🐙</span>
+            <div>
+              <strong>GitHub</strong>
+              <div>https://github.com/mahbubhossen</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <p>© <span id="year"></span> Mahbub Hossen — All rights reserved.</p>
+        <a class="to-top" href="#top" aria-label="Back to top">↑ Back to top</a>
+      </div>
+    </footer>
+
+    <noscript
+      >This site uses JavaScript to load skills and projects from
+      JSON.</noscript
+    >
+    <script src="script.js" defer></script>
+  </body>
+</html>
